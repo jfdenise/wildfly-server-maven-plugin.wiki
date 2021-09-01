@@ -298,8 +298,7 @@ execution in dedicated processes. For example:  +
 &lt;jboss-fork-embedded&gt;true&lt;/jboss-fork-embedded&gt; +
 &lt;/plugin-options&gt; +
 *Alias is*: `plugin-options`.
-|`<<projectBuildDir>>`|`String`|`-`|Project build dir. +
-*Default value is*: `${project.build.directory}`. +
+
 
 |`<<provisioningFile>>`|`File`|`-`|The path to the `provisioning.xml` file to use. Note
 that this cannot be used with the `feature-packs` or
@@ -484,16 +483,6 @@ execution in dedicated processes. For example:  +
 * *Type*: `java.util.Map`
 * *Required*: `No`
 * *Alias*: `plugin-options`
-
-
-
-[[projectBuildDir]] *projectBuildDir* +
-Project build dir.
-
-* *Type*: `java.lang.String`
-* *Required*: `No`
-* *Default*: `${project.build.directory}`
-
 
 
 [[provisioningFile]] *provisioningFile* +
